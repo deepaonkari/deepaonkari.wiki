@@ -1,0 +1,7 @@
+
+Wax carving is the shaping of wax using
+tools usually associated with machining:
+rotary tools, saws, files and burins or
+gravers. Actual knives can be used and
+most certainly are, but the hardness of the
+material is such that they are not the idea
